@@ -71,7 +71,7 @@ Everything (the DLL, `Microsoft.Extensions.Logging.Abstractions.dll` and the
 
 Every green CI run uploads two artifacts — **`Se7enTun-win-x64`** and
 **`Se7enTun-win-x86`** — downloadable from the
-[Actions tab](https://github.com/Delta-Kronecker/tun/actions). Each zip contains:
+[Actions tab](https://github.com/AhmadGolbooee/tun/actions). Each zip contains:
 
 ```
 Se7enTun.dll              (x64 in one artifact, x86 in the other)
