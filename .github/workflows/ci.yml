@@ -6,8 +6,6 @@ name: CI
 # integration harness is deliberately not run here: it needs a real adapter,
 # Administrator rights and a live SOCKS5 upstream on an interactive machine.
 on:
-  push:
-    branches: [ master, main ]
   pull_request:
   workflow_dispatch:
 
